@@ -7,6 +7,7 @@ module uart_rx(
     );
 
 
+
 parameter IDLE = 3'b000,
           START = 3'b001,
           DATA = 3'b010,
